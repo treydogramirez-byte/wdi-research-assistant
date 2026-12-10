@@ -1,0 +1,3 @@
+{"step": 0, "phase": "observe", "request": "What was the population of Atlantis in 2023?", "offline": false, "live": false}
+{"step": 1, "phase": "decide", "planner": "local", "plan": {"intent": "unknown_country", "actions": [], "detail": "Atlantis"}}
+{"step": 3, "phase": "record", "answer": "I don't recognise that country. Please use a country name or a three-letter ISO code, such as USA, CHN, IND, or BRA."}

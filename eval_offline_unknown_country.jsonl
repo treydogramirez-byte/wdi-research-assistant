@@ -1,0 +1,4 @@
+{"step": 0, "phase": "observe", "request": "What was the population of Japan in 2023?", "offline": true, "live": false}
+{"step": 1, "phase": "decide", "planner": "local", "plan": {"intent": "lookup", "actions": [{"tool": "get_indicator_values", "args": {"indicator": "SP.POP.TOTL", "countries": ["JPN"], "start_year": 2023, "end_year": 2023}}]}}
+{"step": 3, "phase": "act", "action": {"tool": "get_indicator_values", "args": {"indicator": "SP.POP.TOTL", "countries": ["JPN"], "start_year": 2023, "end_year": 2023}}, "result": "failed", "summary": "{'ok': False, 'error': 'offline mode and no local fixture data for JPN (fixture covers BRA, CHN, IND, USA)', 'source': 'local fixture'}"}
+{"step": 4, "phase": "record", "answer": "I couldn't answer that: offline mode and no local fixture data for JPN (fixture covers BRA, CHN, IND, USA)"}
